@@ -40,3 +40,8 @@ bash REPLAY.sh
 ## AI Trajectory
 
 See [`AI_TRAJECTORY.md`](AI_TRAJECTORY.md) and [`trace/session_trace.jsonl`](trace/session_trace.jsonl) (43 sanitized single-problem events across 2 sessions, UTC `2026-12-20T20:18:52Z` to `2026-12-20T20:53:37Z`).
+
+## Companion Proofs Added
+
+- [`ONE-WAVEFORM.md`](ONE-WAVEFORM.md) & [`check_waveform.py`](check_waveform.py): Universal deterministic open-loop calibration waveform with polynomial slot bound and minimax short-time comparison against arbitrary feedback (referenced in `PROOF.md` §2), verified by exact rational linear algebra (`check_waveform.py`).
+- [`EXCURSIONS.md`](EXCURSIONS.md): Two-level unital symmetric-flip example proving almost-sure recurrent excursions under any consistent policy alongside deterministic-time regular-order regulation, matching relative-entropy scaling, and minimax squared risk (referenced in `PROOF.md` §7).
